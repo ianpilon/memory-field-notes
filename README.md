@@ -1,10 +1,12 @@
 # The engine: a closed cycle over reservoirs
 
+> **Part of my memory work:** [Start here](https://ianpilon.github.io/memory/) · [1 · Idea](https://memory-as-construction-site.vercel.app) · [2 · Blueprint](https://ianpilon.github.io/agent-memory-architecture/) · [3 · Build](https://ianpilon.github.io/hermes-foundational-memory/) · [Picture](https://ianpilon.github.io/agent-memory-architecture/living-loop.html) · **Playground** (this repo)
+
 ![Vol. I, "How one memory wakes another" — the series opener at the site root](screenshot.png)
 
 **Live page:** https://ianpilon.github.io/memory-field-notes/engine.html — the series opens with Vol. I at the [site root](https://ianpilon.github.io/memory-field-notes/).
 
-An interactive essay on the reservoir-computing model of memory, with a real echo state network running live in the browser. Field Notes Vol. II, following [spreading-activation-demo](https://github.com/ianpilon/spreading-activation-demo) (Vol. I).
+An interactive essay on the reservoir-computing model of memory, with a real echo state network running live in the browser. Field Notes Vol. II, following [Vol. I](https://ianpilon.github.io/memory-field-notes/) at the site root.
 
 ## The model
 
@@ -45,6 +47,6 @@ Vol. III conceded that the model didn't touch memories being reshaped by every a
 
 Gist / detail / intrusion meters are scored against an offstage copy of the original event that the network (like a real rememberer) has no access to.
 
-All four volumes live in this repo and carry a shared series nav: Vol. I (`index.html`, the site root, a copy of [spreading-activation-demo](https://github.com/ianpilon/spreading-activation-demo)), Vol. II (`engine.html`), Vol. III (`contrast.html`), and Vol. IV (`reconsolidation.html`), so you can move between volumes without leaving the site.
+All four volumes live in this repo and carry a shared series nav: Vol. I (`index.html`, the site root), Vol. II (`engine.html`), Vol. III (`contrast.html`), and Vol. IV (`reconsolidation.html`), so you can move between volumes without leaving the site.
 
 Each page is one self-contained HTML file: inline CSS, canvas simulation, and SVG, no external assets. Companion to the [living-loop mental model](https://ianpilon.github.io/agent-memory-architecture/living-loop.html) in [agent-memory-architecture](https://github.com/ianpilon/agent-memory-architecture).
